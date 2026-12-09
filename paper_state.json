@@ -1,16 +1,6 @@
 {
- "cash": 864.3487366791855,
- "positions": [
-  {
-   "mint": "GqnGXHfVyQWvCSEmqzAEMyHe8XdPmYJzNMxCYcqFpump",
-   "symbol": "UBF",
-   "entry": 0.42772099999999996,
-   "qty": 116.89863251979679,
-   "size": 50.0,
-   "entry_liq": 1329741.49,
-   "opened": 1796791230.859789
-  }
- ],
+ "cash": 935.312694492807,
+ "positions": [],
  "closed": [
   {
    "symbol": "USDF",
@@ -71,6 +61,12 @@
    "pnl_pct": -98.06,
    "pnl_usd": -49.03,
    "reason": "stop-loss"
+  },
+  {
+   "symbol": "UBF",
+   "pnl_pct": 41.93,
+   "pnl_usd": 20.96,
+   "reason": "kar al"
   }
  ],
  "seen": [
