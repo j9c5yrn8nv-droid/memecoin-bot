@@ -1,16 +1,6 @@
 {
- "cash": 885.312694492807,
- "positions": [
-  {
-   "mint": "UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump",
-   "symbol": "FAKEBEAR",
-   "entry": 0.0006012859999999999,
-   "qty": 83155.10422660765,
-   "size": 50.0,
-   "entry_liq": 50063.54,
-   "opened": 1796954833.9603827
-  }
- ],
+ "cash": 946.628856851485,
+ "positions": [],
  "closed": [
   {
    "symbol": "USDF",
@@ -77,6 +67,12 @@
    "pnl_pct": 41.93,
    "pnl_usd": 20.96,
    "reason": "kar al"
+  },
+  {
+   "symbol": "FAKEBEAR",
+   "pnl_pct": 22.63,
+   "pnl_usd": 11.32,
+   "reason": "sure doldu"
   }
  ],
  "seen": [
@@ -94,5 +90,5 @@
   "GqnGXHfVyQWvCSEmqzAEMyHe8XdPmYJzNMxCYcqFpump",
   "UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump"
  ],
- "last_report": 1796954064.5028582
+ "last_report": 1797067297.092733
 }
