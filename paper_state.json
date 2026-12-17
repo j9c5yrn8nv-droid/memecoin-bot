@@ -1,16 +1,6 @@
 {
- "cash": 896.628856851485,
- "positions": [
-  {
-   "mint": "nti5rQLTGsoxTLGzQq4eyvBFZ8bGxX12yFYQbuMpump",
-   "symbol": "MCU",
-   "entry": 2.8622999999999994,
-   "qty": 17.46846941271006,
-   "size": 50.0,
-   "entry_liq": 3275334.44,
-   "opened": 1797452034.4655411
-  }
- ],
+ "cash": 961.6692090158284,
+ "positions": [],
  "closed": [
   {
    "symbol": "USDF",
@@ -83,6 +73,12 @@
    "pnl_pct": 22.63,
    "pnl_usd": 11.32,
    "reason": "sure doldu"
+  },
+  {
+   "symbol": "MCU",
+   "pnl_pct": 30.08,
+   "pnl_usd": 15.04,
+   "reason": "kar al"
   }
  ],
  "seen": [
