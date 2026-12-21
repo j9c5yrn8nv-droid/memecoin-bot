@@ -1,16 +1,6 @@
 {
- "cash": 902.7387776119796,
- "positions": [
-  {
-   "mint": "86KFiD5eWSivaPCgQC93wzkXMbZBSJF1GiP795fzpump",
-   "symbol": "USFF",
-   "entry": 1.3397999999999999,
-   "qty": 37.319002836244216,
-   "size": 50.0,
-   "entry_liq": 2362533.53,
-   "opened": 1797781876.4520602
-  }
- ],
+ "cash": 906.2735439950218,
+ "positions": [],
  "closed": [
   {
    "symbol": "USDF",
@@ -94,6 +84,12 @@
    "symbol": "SLUSH",
    "pnl_pct": -17.86,
    "pnl_usd": -8.93,
+   "reason": "stop-loss"
+  },
+  {
+   "symbol": "USFF",
+   "pnl_pct": -92.93,
+   "pnl_usd": -46.47,
    "reason": "stop-loss"
   }
  ],
