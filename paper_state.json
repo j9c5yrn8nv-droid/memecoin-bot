@@ -1,6 +1,16 @@
 {
- "cash": 906.2735439950218,
- "positions": [],
+ "cash": 856.2735439950218,
+ "positions": [
+  {
+   "mint": "rbCxVXkYJGTCzmt3YTusQTCy63UmnTHoboXM9eGpump",
+   "symbol": "MEOWCIA",
+   "entry": 0.0008900535,
+   "qty": 56176.3983850409,
+   "size": 50.0,
+   "entry_liq": 60843.8,
+   "opened": 1797963090.483562
+  }
+ ],
  "closed": [
   {
    "symbol": "USDF",
@@ -109,7 +119,8 @@
   "UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump",
   "nti5rQLTGsoxTLGzQq4eyvBFZ8bGxX12yFYQbuMpump",
   "HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump",
-  "86KFiD5eWSivaPCgQC93wzkXMbZBSJF1GiP795fzpump"
+  "86KFiD5eWSivaPCgQC93wzkXMbZBSJF1GiP795fzpump",
+  "rbCxVXkYJGTCzmt3YTusQTCy63UmnTHoboXM9eGpump"
  ],
  "last_report": 1797926802.5777507
 }
