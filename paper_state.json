@@ -1,16 +1,6 @@
 {
- "cash": 872.8953818957772,
- "positions": [
-  {
-   "mint": "svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump",
-   "symbol": "PRECIOUS",
-   "entry": 0.0009184734999999999,
-   "qty": 54438.15199894173,
-   "size": 50.0,
-   "entry_liq": 62230.43,
-   "opened": 1798003595.8226957
-  }
- ],
+ "cash": 940.13684286335,
+ "positions": [],
  "closed": [
   {
    "symbol": "USDF",
@@ -106,6 +96,12 @@
    "symbol": "MEOWCIA",
    "pnl_pct": 33.24,
    "pnl_usd": 16.62,
+   "reason": "kar al"
+  },
+  {
+   "symbol": "PRECIOUS",
+   "pnl_pct": 34.48,
+   "pnl_usd": 17.24,
    "reason": "kar al"
   }
  ],
