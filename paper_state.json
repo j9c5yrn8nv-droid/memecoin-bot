@@ -1,6 +1,16 @@
 {
- "cash": 940.13684286335,
- "positions": [],
+ "cash": 890.13684286335,
+ "positions": [
+  {
+   "mint": "JRgoYsTnXkpbYN1Ci1gLcYLZJme7eEhEQTAPfkHpump",
+   "symbol": "MOOVEON",
+   "entry": 0.0009510549999999999,
+   "qty": 52573.19503078161,
+   "size": 50.0,
+   "entry_liq": 66370.4,
+   "opened": 1798134142.010737
+  }
+ ],
  "closed": [
   {
    "symbol": "USDF",
@@ -123,7 +133,8 @@
   "HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump",
   "86KFiD5eWSivaPCgQC93wzkXMbZBSJF1GiP795fzpump",
   "rbCxVXkYJGTCzmt3YTusQTCy63UmnTHoboXM9eGpump",
-  "svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump"
+  "svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump",
+  "JRgoYsTnXkpbYN1Ci1gLcYLZJme7eEhEQTAPfkHpump"
  ],
  "last_report": 1798099624.7955945
 }
