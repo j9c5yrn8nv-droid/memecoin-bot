@@ -1,16 +1,6 @@
 {
- "cash": 890.13684286335,
- "positions": [
-  {
-   "mint": "JRgoYsTnXkpbYN1Ci1gLcYLZJme7eEhEQTAPfkHpump",
-   "symbol": "MOOVEON",
-   "entry": 0.0009510549999999999,
-   "qty": 52573.19503078161,
-   "size": 50.0,
-   "entry_liq": 66370.4,
-   "opened": 1798134142.010737
-  }
- ],
+ "cash": 957.9746650713191,
+ "positions": [],
  "closed": [
   {
    "symbol": "USDF",
@@ -112,6 +102,12 @@
    "symbol": "PRECIOUS",
    "pnl_pct": 34.48,
    "pnl_usd": 17.24,
+   "reason": "kar al"
+  },
+  {
+   "symbol": "MOOVEON",
+   "pnl_pct": 35.68,
+   "pnl_usd": 17.84,
    "reason": "kar al"
   }
  ],
