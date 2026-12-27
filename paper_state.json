@@ -1,16 +1,6 @@
 {
- "cash": 907.9746650713191,
- "positions": [
-  {
-   "mint": "QTXLHxHwcNq2DEJ1FVvoTatuajZAisdg6oYDCzypump",
-   "symbol": "E",
-   "entry": 0.001062705,
-   "qty": 47049.74569612451,
-   "size": 50.0,
-   "entry_liq": 70623.39,
-   "opened": 1798382106.9554565
-  }
- ],
+ "cash": 949.378394234163,
+ "positions": [],
  "closed": [
   {
    "symbol": "USDF",
@@ -119,6 +109,12 @@
    "pnl_pct": 35.68,
    "pnl_usd": 17.84,
    "reason": "kar al"
+  },
+  {
+   "symbol": "E",
+   "pnl_pct": -17.19,
+   "pnl_usd": -8.6,
+   "reason": "stop-loss"
   }
  ],
  "seen": [
