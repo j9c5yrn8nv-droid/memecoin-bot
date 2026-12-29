@@ -1,16 +1,6 @@
 {
- "cash": 899.378394234163,
- "positions": [
-  {
-   "mint": "qZH2QhFGP8skiQCT1BaaJ3n6weUE6gpAePCYv9Wpump",
-   "symbol": "GOLDPHANT",
-   "entry": 0.0008227589999999998,
-   "qty": 60771.13711305499,
-   "size": 50.0,
-   "entry_liq": 59479.3,
-   "opened": 1798476319.314542
-  }
- ],
+ "cash": 941.8008715331048,
+ "positions": [],
  "closed": [
   {
    "symbol": "USDF",
@@ -124,6 +114,12 @@
    "symbol": "E",
    "pnl_pct": -17.19,
    "pnl_usd": -8.6,
+   "reason": "stop-loss"
+  },
+  {
+   "symbol": "GOLDPHANT",
+   "pnl_pct": -15.16,
+   "pnl_usd": -7.58,
    "reason": "stop-loss"
   }
  ],
